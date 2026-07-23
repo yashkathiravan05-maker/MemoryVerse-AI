@@ -1,0 +1,6 @@
+{
+  "name": "MemoryVerse AI",
+  "description": "AI-powered Digital Identity System for analyzing academic & professional journeys from documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
